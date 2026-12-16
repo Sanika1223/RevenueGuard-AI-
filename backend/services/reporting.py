@@ -44,7 +44,9 @@ def case_pdf(case_id, path=None):
          ("Ledger evidence",[(e["expected_field"].replace("_paise","").replace("_"," ").title(),money(e["expected"])),
           (e["actual_field"].replace("_paise","").replace("_"," ").title(),money(e["actual"])),
           ("ML leakage probability",f"{c['ml_probability']:.1%}" if c["ml_probability"] is not None else "Not scored")]),
-         ("Recommended next action",c["summary"])])
+         ("Recommended next action",c["summary"])] +
+         [("AI investigation advisory (unverified)", h["note"])
+          for h in c["history"] if h["action"] == "AI investigation completed"][-1:])
 
 def summary_data():
     with connect() as db:
