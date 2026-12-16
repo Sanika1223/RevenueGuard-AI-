@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: revenueguard-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile.public
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false

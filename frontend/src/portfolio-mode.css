@@ -1,0 +1,10 @@
+/* Scope public-only changes to the built portfolio application. */
+html[data-portfolio="true"] .drawer .panel.stack,
+html[data-portfolio="true"] .drawer .top-actions > button {
+  display: none !important;
+}
+html[data-portfolio="true"] .drawer .top-actions::after {
+  content: "Read-only demo · Saved AI findings are in the audit trail.";
+  color: var(--muted, #637288);
+  font-size: 12px;
+}
