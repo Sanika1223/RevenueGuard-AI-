@@ -1,0 +1,197 @@
+{
+  "kpi": {
+    "cases": 5401,
+    "potential_paise": 1358323155,
+    "confirmed_paise": 0,
+    "recovered_paise": 0,
+    "pending_review_paise": 1358323155,
+    "confirmed_outstanding_paise": 0,
+    "orders": 120500,
+    "gross_paise": 258953486700,
+    "ml_only_reviews": 5880,
+    "recovery_rate": 0
+  },
+  "by_type": [
+    {
+      "leakage_type": "Invoice mismatch",
+      "cases": 1028,
+      "amount_paise": 375799440
+    },
+    {
+      "leakage_type": "Margin loss",
+      "cases": 1111,
+      "amount_paise": 350377814
+    },
+    {
+      "leakage_type": "Refund discrepancy",
+      "cases": 1106,
+      "amount_paise": 299663759
+    },
+    {
+      "leakage_type": "Excessive discount",
+      "cases": 1071,
+      "amount_paise": 273220814
+    },
+    {
+      "leakage_type": "Duplicate payment",
+      "cases": 1085,
+      "amount_paise": 59261328
+    }
+  ],
+  "by_status": [
+    {
+      "status": "Open",
+      "cases": 5401
+    }
+  ],
+  "trend": [
+    {
+      "month": "2025-01",
+      "amount_paise": 104250159,
+      "cases": 484
+    },
+    {
+      "month": "2025-02",
+      "amount_paise": 93771940,
+      "cases": 401
+    },
+    {
+      "month": "2025-03",
+      "amount_paise": 97284959,
+      "cases": 462
+    },
+    {
+      "month": "2025-04",
+      "amount_paise": 112456583,
+      "cases": 438
+    },
+    {
+      "month": "2025-05",
+      "amount_paise": 150566540,
+      "cases": 463
+    },
+    {
+      "month": "2025-06",
+      "amount_paise": 107248661,
+      "cases": 400
+    },
+    {
+      "month": "2025-07",
+      "amount_paise": 105422299,
+      "cases": 451
+    },
+    {
+      "month": "2025-08",
+      "amount_paise": 110607629,
+      "cases": 470
+    },
+    {
+      "month": "2025-09",
+      "amount_paise": 101547010,
+      "cases": 456
+    },
+    {
+      "month": "2025-10",
+      "amount_paise": 119956345,
+      "cases": 424
+    },
+    {
+      "month": "2025-11",
+      "amount_paise": 105120524,
+      "cases": 423
+    },
+    {
+      "month": "2025-12",
+      "amount_paise": 127992487,
+      "cases": 491
+    },
+    {
+      "month": "2026-01",
+      "amount_paise": 22098019,
+      "cases": 38
+    }
+  ],
+  "by_region": [
+    {
+      "region": "North",
+      "amount_paise": 294894789,
+      "cases": 1109
+    },
+    {
+      "region": "East",
+      "amount_paise": 282032523,
+      "cases": 1070
+    },
+    {
+      "region": "South",
+      "amount_paise": 274244350,
+      "cases": 1070
+    },
+    {
+      "region": "Central",
+      "amount_paise": 257096657,
+      "cases": 1097
+    },
+    {
+      "region": "West",
+      "amount_paise": 250054836,
+      "cases": 1055
+    }
+  ],
+  "severity": [
+    {
+      "severity": "Critical",
+      "cases": 8
+    },
+    {
+      "severity": "High",
+      "cases": 71
+    },
+    {
+      "severity": "Low",
+      "cases": 4892
+    },
+    {
+      "severity": "Medium",
+      "cases": 430
+    }
+  ],
+  "alerts": [
+    {
+      "status": "Preview",
+      "alerts": 2
+    }
+  ],
+  "historical": {
+    "cases": 5363,
+    "loss_paise": 1336225136
+  },
+  "demo": {
+    "cases": 38,
+    "loss_paise": 22098019
+  },
+  "pipeline_runs": [
+    {
+      "status": "Success",
+      "details": "{\"batches\": [{\"batch_id\": \"B-4c555d965773b86ad792\", \"row_count\": 500, \"already_loaded\": false}], \"errors\": [], \"scan\": {\"scanned\": 500, \"created\": 38, \"ml_only_reviews\": 26, \"drift\": {\"log_gross\": 0.0065, \"quantity\": 0.0053, \"approved_discount_rate\": 0.0015, \"applied_discount_rate\": 0.0019, \"invoice_gap_rate\": 0.0133, \"disbursement_gap_rate\": 0.0009, \"refund_gap_rate\": 0.0008, \"cost_gap_rate\": 0.0203, \"duplicate_ref_count\": 0.0009, \"capture_variance_rate\": 0.0, \"cost_rate\": 0.0198}}, \"outbox\": {\"sent\": 0, \"preview\": 2, \"failed_or_uncertain\": 0}}"
+    },
+    {
+      "status": "Success",
+      "details": "{\"batches\": [], \"errors\": [], \"scan\": {\"scanned\": 0, \"created\": 0, \"drift\": {}}, \"outbox\": {\"sent\": 0, \"preview\": 0, \"failed_or_uncertain\": 0}}"
+    }
+  ],
+  "alert_evidence": [
+    {
+      "alert_id": "instant-RG-3214211A9EF2A1",
+      "subject": "Critical revenue leakage detected | RG-3214211A9EF2A1",
+      "status": "Preview",
+      "attachment": "RG-3214211A9EF2A1.pdf"
+    },
+    {
+      "alert_id": "instant-RG-404FB0F1A4D269",
+      "subject": "High revenue leakage detected | RG-404FB0F1A4D269",
+      "status": "Preview",
+      "attachment": null
+    }
+  ]
+}

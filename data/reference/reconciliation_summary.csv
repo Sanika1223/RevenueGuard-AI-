@@ -1,0 +1,6 @@
+leakage_type,cases,amount_paise
+Invoice mismatch,1028,375799440
+Margin loss,1111,350377814
+Refund discrepancy,1106,299663759
+Excessive discount,1071,273220814
+Duplicate payment,1085,59261328

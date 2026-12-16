@@ -1,0 +1,7 @@
+table,rows,columns,null_cells,duplicate_primary_keys,orphan_rows
+transactions,120000,9,0,0,0
+invoices,120000,3,0,0,0
+discounts,120000,3,0,0,0
+payments,241079,5,0,0,0
+refunds,120000,4,0,0,0
+product_costs,120000,4,0,0,0

@@ -1,0 +1,118 @@
+{
+  "model": "HistGradientBoostingClassifier",
+  "train_rows": 96000,
+  "test_rows": 24000,
+  "train_end": "2025-10-20T04:39:31+00:00",
+  "test_start": "2025-10-20T04:50:08+00:00",
+  "test_positive_rows": 1087,
+  "threshold": 0.5,
+  "roc_auc": 0.9999720754852431,
+  "average_precision": 0.9994259919195828,
+  "classifier": {
+    "0": {
+      "precision": 0.9989534731609471,
+      "recall": 0.9998254266137128,
+      "f1-score": 0.9993892596955023,
+      "support": 22913.0
+    },
+    "1": {
+      "precision": 0.9962511715089035,
+      "recall": 0.9779208831646734,
+      "f1-score": 0.9870009285051068,
+      "support": 1087.0
+    },
+    "accuracy": 0.9988333333333334,
+    "macro avg": {
+      "precision": 0.9976023223349253,
+      "recall": 0.9888731548891931,
+      "f1-score": 0.9931950941003045,
+      "support": 24000.0
+    },
+    "weighted avg": {
+      "precision": 0.9988310814152898,
+      "recall": 0.9988333333333334,
+      "f1-score": 0.9988281715286708,
+      "support": 24000.0
+    }
+  },
+  "classifier_confusion_matrix": [
+    [
+      22909,
+      4
+    ],
+    [
+      24,
+      1063
+    ]
+  ],
+  "isolation_forest": {
+    "0": {
+      "precision": 0.9564299846120027,
+      "recall": 0.9494173613232663,
+      "f1-score": 0.9529107713872705,
+      "support": 22913.0
+    },
+    "1": {
+      "precision": 0.07649402390438247,
+      "recall": 0.08831646734130635,
+      "f1-score": 0.08198121263877028,
+      "support": 1087.0
+    },
+    "accuracy": 0.9104166666666667,
+    "macro avg": {
+      "precision": 0.5164620042581926,
+      "recall": 0.5188669143322863,
+      "f1-score": 0.5174459920130204,
+      "support": 24000.0
+    },
+    "weighted avg": {
+      "precision": 0.9165762183916201,
+      "recall": 0.9104166666666667,
+      "f1-score": 0.9134649201222863,
+      "support": 24000.0
+    }
+  },
+  "rules": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 22913.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1087.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24000.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24000.0
+    }
+  },
+  "synthetic_data_warning": "Injected patterns are defined from reconciliation gaps; these metrics do not demonstrate real-world generalization.",
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "permutation_importance": {
+    "log_gross": -0.0003081903926509903,
+    "quantity": -5.744043465871762e-05,
+    "approved_discount_rate": 0.28931309633689245,
+    "applied_discount_rate": 0.5109550546876576,
+    "invoice_gap_rate": 0.21764226662879071,
+    "disbursement_gap_rate": 0.30292747571912887,
+    "refund_gap_rate": 0.316230541158583,
+    "cost_gap_rate": 0.23706493685867913,
+    "duplicate_ref_count": 0.0,
+    "capture_variance_rate": 0.0,
+    "cost_rate": 0.00029557161729643067
+  }
+}

@@ -1,0 +1,18 @@
+From: revenueguard@example.invalid
+To: finance@example.invalid
+Subject: High revenue leakage detected | RG-404FB0F1A4D269
+Message-ID: <instant-RG-404FB0F1A4D269@revenueguard.local>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+RevenueGuard AI
+
+High estimated loss: INR 36,282.40
+Pattern: Margin loss
+Investigation: RG-404FB0F1A4D269
+
+Margin loss: reconciled variance of INR 36,282.40. Compare recorded supplier =
+cost to contract; investigate cost correction.
+
+Review and confirm before any corrective action. Synthetic demonstration.
