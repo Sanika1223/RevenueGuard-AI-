@@ -4,13 +4,21 @@
 
 RevenueGuard AI is an end-to-end financial intelligence system designed to identify revenue leakage, investigate financial discrepancies, explain machine learning predictions and automate reporting and stakeholder notifications.
 
+## Live dashboard
+
+[Open the RevenueGuard AI demo](https://revenueguard-ai.paratesanika.workers.dev/)
+
+The Cloudflare demo is read-only and uses a synthetic snapshot of 120,000 orders. Explore monthly leakage, compare patterns and regions, and inspect case evidence. Filter investigations by risk, pattern, or status, review model evaluation, and download sample PDF reports.
+
+The full local setup supports case updates, Ollama-assisted investigations, report generation, and Gmail alerts.
+
 ## Key Features
 
 - Automated financial data ingestion and validation
 - SQL-based financial reconciliation
 - Five revenue leakage detection patterns
 - Isolation Forest anomaly detection
-- XGBoost risk classification
+- XGBoost risk classification with a Scikit-learn histogram gradient boosting fallback
 - SHAP model explainability
 - Ollama-powered financial investigations
 - Real-time-style email alerts using Gmail API and OAuth 2.0
